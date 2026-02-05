@@ -40,7 +40,7 @@ app.get("/:shortCode", async (req, res) => {
   }
 });
 
-const PORT = 5000;
+const PORT = process.env.PORT || 5000
 
 /* MongoDB (optional for dev smoke runs) */
 if (process.env.MONGO_URI) {
@@ -58,7 +58,7 @@ app.get("/", (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Server started on port ${PORT}`);
+  console.log(`Server started on port ${PORT}`)
 });
 
 
